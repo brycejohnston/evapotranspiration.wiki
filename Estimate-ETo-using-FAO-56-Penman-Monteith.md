@@ -59,7 +59,8 @@ ni_sw_rad = Evapotranspiration::FAO.net_in_sol_rad(sol_rad)
 ### Net outgoing longwave radiation
 
 # Use Evapotranspiration::FAO.net_out_lw_rad
-no_lw_rad = Evapotranspiration::FAO.net_out_lw_rad(temp_low_k, temp_high_k, sol_rad, cs_rad, avp)
+no_lw_rad = Evapotranspiration::FAO.net_out_lw_rad(temp_low_k, temp_high_k, sol_rad, 
+  cs_rad, avp)
 
 ### Net radiation
 
@@ -75,5 +76,6 @@ psy = Evapotranspiration::FAO.psy_const(atmos_pres)
 ### Estimate reference evapotranspiration (ETo)
 
 # Use Evapotranspiration::FAO.fao56_penman_monteith
-ref_et = Evapotranspiration::FAO.fao56_penman_monteith(net_rad, temp_avg_k, wind_speed_avg, svp_avg, avp, delta_svp, psy)
+ref_et = Evapotranspiration::FAO.fao56_penman_monteith(net_rad, temp_avg_k, wind_speed_avg, 
+  svp_avg, avp, delta_svp, psy)
 ```
