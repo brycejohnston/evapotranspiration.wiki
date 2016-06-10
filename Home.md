@@ -1,1 +1,1 @@
-Welcome to the Evapotranspiration wiki where you will find additional information and usage examples.
+Welcome to the Evapotranspiration Wiki where you will find additional information and usage examples.
