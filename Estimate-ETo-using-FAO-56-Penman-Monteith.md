@@ -1,4 +1,4 @@
-This example will get the current day's ETo / PET using the FAO-56 Penman-Monteith equation for Manhattan, KS, USA.
+This example will get the current day's ETo / PET using the FAO-56 Penman-Monteith equation for Manhattan, KS, USA. In this scenario the only weather data we have is max/min air temperature, average relative humidity, and average wind speed. Solar radiation is estimated through provided methods in the FAO module.
 
 ```ruby
 require 'evapotranspiration'
